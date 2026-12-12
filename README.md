@@ -517,7 +517,7 @@ Autogenerieren Sie fiktive Personas mit den folgenden Online-Tools:
 - [Know Em](https://knowem.com)
 - [Name Checkr](https://namecheckr.com)
 - [Name Vine](https://namevine.com)
-- [User Search](https://usersearch.org)
+- [User Search](https://usersearch.com/)
 - [Discord Info](https://discord.id/)
 - [socid_extractor](https://github.com/soxoj/socid-extractor)
 - [Webmii](https://webmii.com/)
